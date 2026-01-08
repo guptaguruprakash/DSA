@@ -1,0 +1,2 @@
+ht;
+    struct BinaryTree *par
